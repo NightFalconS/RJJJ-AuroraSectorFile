@@ -1,0 +1,8 @@
+//This file contains all IAs, FAs and MAs of Tachikawa
+
+////////////////////////////////PROCEDURES////////////////////////////////
+////////////////INITIAL APPROACH////////////////
+RJTC;01;01-TACAN-HALHI-IA;HALHI;HALHI;3;
+HALHI;HALHI;4000-1900;
+N035.39.42.483;E139.24.24.202;D3.3 TNT 1400+;
+N035.42.29.768;E139.24.02.116;MAP;
